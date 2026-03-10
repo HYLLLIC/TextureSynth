@@ -1,0 +1,34 @@
+# Xcode build output
+Builds/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcworkspace/xcshareddata/
+DerivedData/
+
+# Projucer-generated IDE projects (regenerated from .jucer)
+Builds/
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# JuceHeader (auto-generated)
+JuceLibraryCode/
+
+# VST3 build artifacts
+*.vst3
+
+# Compiled plugin in system dirs (local installs)
+~/Library/Audio/Plug-Ins/
+
+# CLion / CMake
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+
+# VS Code
+.vscode/
+
+# vim/emacs swap files
+*.swp
+*~
