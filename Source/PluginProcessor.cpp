@@ -186,6 +186,12 @@ void TextureSynthAudioProcessor::setStateInformation (const void* data, int size
 }
 
 //==============================================================================
+juce::AudioProcessorEditor* TextureSynthAudioProcessor::createEditor()
+{
+    return new TextureSynthAudioProcessorEditor (*this);
+}
+
+//==============================================================================
 juce::AudioProcessor* JUCE_CALLTYPE createPluginFilter()
 {
     return new TextureSynthAudioProcessor();
