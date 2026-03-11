@@ -40,7 +40,8 @@ TextureSynthAudioProcessorEditor::TextureSynthAudioProcessorEditor (TextureSynth
       // Master
       masterGain ("Gain",  p.apvts, "masterGain")
 {
-    for (auto* c : { (juce::Component*)&osc1Level,  &osc1Morph,  &osc1Tune,  &osc1Detune,
+    for (juce::Component* c : std::initializer_list<juce::Component*>{
+                                       &osc1Level,  &osc1Morph,  &osc1Tune,  &osc1Detune,
                                        &osc1WaveA,  &osc1WaveB,
                                        &osc2Level,  &osc2Morph,  &osc2Tune,  &osc2Detune,
                                        &osc2WaveA,  &osc2WaveB,
